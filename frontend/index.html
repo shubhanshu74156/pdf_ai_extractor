@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PDF Uploader</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>PDF Uploader</h1>
+
+      <section id="uploader">
+        <input id="fileInput" type="file" accept="application/pdf" />
+        <button id="uploadBtn">Upload</button>
+        <div id="status"></div>
+      </section>
+
+      <section id="documents">
+        <h2>Documents</h2>
+        <ul id="docList"></ul>
+      </section>
+
+      <section id="viewer">
+        <h2>Document Viewer</h2>
+        <div id="docMeta"></div>
+        <div id="pages"></div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

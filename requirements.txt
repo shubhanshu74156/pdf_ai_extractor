@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pypdf
+sqlalchemy
+
+# Optional: used to call Ollama HTTP API if desired
+requests
+sentence-transformers
+numpy
+

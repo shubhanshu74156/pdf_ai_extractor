@@ -1,0 +1,7 @@
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; padding: 24px; }
+main { max-width: 900px; margin: auto; }
+h1 { margin-bottom: 12px; }
+#uploader { margin-bottom: 18px; }
+#status { margin-top: 8px; color: #333; }
+.page { border: 1px solid #ddd; padding: 12px; margin-bottom: 12px; }
+pre { white-space: pre-wrap; font-family: inherit; }
